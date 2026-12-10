@@ -1,16 +1,14 @@
 use aiken/collection/list
-use aiken/option.{Option, Some, None}
-use cardano/address.{Credential, VerificationKey}
+use cardano/address.{VerificationKey}
 use cardano/assets
 use cardano/transaction.{
-  InlineDatum,
-  Input,
+  NoDatum,
   Output,
   OutputReference,
   Transaction,
   placeholder,
 }
-use helpers.{mock_input, mock_output_reference}
+use helpers.{mock_output_reference}
 
 /// On-chain listing for a Domain Knowledge Pack (DKP).
 /// Off-chain content is addressed by `content_hash` (sha256 of canonical pack).
@@ -100,7 +98,7 @@ fn output_to_publisher(publisher: ByteArray, lovelace: Int) -> Output {
   Output {
     address: address.from_verification_key(publisher),
     value: assets.from_lovelace(lovelace),
-    datum: None,
+    datum: NoDatum,
     reference_script: None,
   }
 }
@@ -118,9 +116,13 @@ test buy_pays_enough() {
       outputs: [output_to_publisher(publisher, 2_000_000)],
       extra_signatories: [],
     }
+  // PackListing / Action → Data for the validator ABI
+  let datum: Data = listing
+  let redeemer: Data = Buy
+
   pack_listing.spend(
-    Some(listing),
-    Buy,
+    Some(datum),
+    redeemer,
     mock_output_reference(0),
     tx,
   )
@@ -135,9 +137,12 @@ test buy_underpay() fail {
       outputs: [output_to_publisher(publisher, 1_000_000)],
       extra_signatories: [],
     }
+  let datum: Data = listing
+  let redeemer: Data = Buy   // or Cancel
+
   pack_listing.spend(
-    Some(listing),
-    Buy,
+    Some(datum),
+    redeemer,
     mock_output_reference(0),
     tx,
   )
@@ -152,9 +157,11 @@ test cancel_with_publisher_sign() {
       outputs: [],
       extra_signatories: [publisher],
     }
+  let datum: Data = listing
+  let redeemer: Data = Cancel
   pack_listing.spend(
-    Some(listing),
-    Cancel,
+    Some(datum),
+    redeemer,
     mock_output_reference(0),
     tx,
   )
@@ -169,9 +176,11 @@ test cancel_without_sign() fail {
       outputs: [],
       extra_signatories: [],
     }
+  let datum: Data = listing
+  let redeemer: Data = Cancel
   pack_listing.spend(
-    Some(listing),
-    Cancel,
+    Some(datum),
+    redeemer,
     mock_output_reference(0),
     tx,
   )
