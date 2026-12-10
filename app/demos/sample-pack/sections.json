@@ -1,0 +1,736 @@
+[
+  {
+    "section_id": "karate-ivan::p000",
+    "ingest_id": "karate-ivan",
+    "ordinal": 0,
+    "title": "SKIF-Europa: https://www.skifeu.com/152620795_6.html SKIF-Bélgica: https://www.skifb.be/wp-content/uploads/2022/02/exam…",
+    "chunk_ids": [
+      "karate-ivan::c00000"
+    ],
+    "page_numbers": [
+      1
+    ],
+    "token_count": 112,
+    "schema_name": "section",
+    "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+    "document_id": "karate-ivan",
+    "created": "2026-11-30",
+    "updated": "2026-12-08"
+  },
+  {
+    "section_id": "karate-ivan::p001",
+    "ingest_id": "karate-ivan",
+    "ordinal": 1,
+    "title": "AS MINHAS MILESTONES",
+    "chunk_ids": [
+      "karate-ivan::c00001"
+    ],
+    "page_numbers": [
+      1
+    ],
+    "token_count": 76,
+    "schema_name": "section",
+    "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+    "document_id": "karate-ivan",
+    "created": "2026-11-30",
+    "updated": "2026-12-08"
+  },
+  {
+    "section_id": "karate-ivan::p002",
+    "ingest_id": "karate-ivan",
+    "ordinal": 2,
+    "title": "SAUDAÇÃO DO INÍCIO DO TREINO",
+    "chunk_ids": [
+      "karate-ivan::c00002"
+    ],
+    "page_numbers": [
+      1
+    ],
+    "token_count": 23,
+    "schema_name": "section",
+    "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+    "document_id": "karate-ivan",
+    "created": "2026-11-30",
+    "updated": "2026-12-08"
+  },
+  {
+    "section_id": "karate-ivan::p003",
+    "ingest_id": "karate-ivan",
+    "ordinal": 3,
+    "title": "TERMOS COMUNS A DECORAR",
+    "chunk_ids": [
+      "karate-ivan::c00003"
+    ],
+    "page_numbers": [
+      1,
+      2
+    ],
+    "token_count": 27,
+    "schema_name": "section",
+    "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+    "document_id": "karate-ivan",
+    "created": "2026-11-30",
+    "updated": "2026-12-08"
+  },
+  {
+    "section_id": "karate-ivan::p004",
+    "ingest_id": "karate-ivan",
+    "ordinal": 4,
+    "title": "Shizen-tai or yoi-dachi: natural body stance Choku-Zuki: Straight Punch, while in yoi-dachi",
+    "chunk_ids": [
+      "karate-ivan::c00004"
+    ],
+    "page_numbers": [
+      2
+    ],
+    "token_count": 47,
+    "schema_name": "section",
+    "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+    "document_id": "karate-ivan",
+    "created": "2026-11-30",
+    "updated": "2026-12-08"
+  },
+  {
+    "section_id": "karate-ivan::p005",
+    "ingest_id": "karate-ivan",
+    "ordinal": 5,
+    "title": "Zenkutsu-dachi Kokutsu-dachi",
+    "chunk_ids": [
+      "karate-ivan::c00005"
+    ],
+    "page_numbers": [
+      2
+    ],
+    "token_count": 12,
+    "schema_name": "section",
+    "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+    "document_id": "karate-ivan",
+    "created": "2026-11-30",
+    "updated": "2026-12-08"
+  },
+  {
+    "section_id": "karate-ivan::p006",
+    "ingest_id": "karate-ivan",
+    "ordinal": 6,
+    "title": "Age-Uke Soto-Uke Uchi-Uke Shuto-Uke",
+    "chunk_ids": [
+      "karate-ivan::c00006"
+    ],
+    "page_numbers": [
+      2
+    ],
+    "token_count": 34,
+    "schema_name": "section",
+    "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+    "document_id": "karate-ivan",
+    "created": "2026-11-30",
+    "updated": "2026-12-08"
+  },
+  {
+    "section_id": "karate-ivan::p007",
+    "ingest_id": "karate-ivan",
+    "ordinal": 7,
+    "title": "Mais termos a aprender neste glossário: http://shotokankaratecsl.com/Info%20-%20GLOSSARY.html",
+    "chunk_ids": [
+      "karate-ivan::c00007"
+    ],
+    "page_numbers": [
+      2,
+      3
+    ],
+    "token_count": 81,
+    "schema_name": "section",
+    "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+    "document_id": "karate-ivan",
+    "created": "2026-11-30",
+    "updated": "2026-12-08"
+  },
+  {
+    "section_id": "karate-ivan::p008",
+    "ingest_id": "karate-ivan",
+    "ordinal": 8,
+    "title": "AQUECIMENTO",
+    "chunk_ids": [
+      "karate-ivan::c00008"
+    ],
+    "page_numbers": [
+      3
+    ],
+    "token_count": 7,
+    "schema_name": "section",
+    "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+    "document_id": "karate-ivan",
+    "created": "2026-11-30",
+    "updated": "2026-12-08"
+  },
+  {
+    "section_id": "karate-ivan::p009",
+    "ingest_id": "karate-ivan",
+    "ordinal": 9,
+    "title": "EXERCÍCIOS A FAZER EM CASA",
+    "chunk_ids": [
+      "karate-ivan::c00009"
+    ],
+    "page_numbers": [
+      3
+    ],
+    "token_count": 62,
+    "schema_name": "section",
+    "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+    "document_id": "karate-ivan",
+    "created": "2026-11-30",
+    "updated": "2026-12-08"
+  },
+  {
+    "section_id": "karate-ivan::p010",
+    "ingest_id": "karate-ivan",
+    "ordinal": 10,
+    "title": "Outros exercícios que complementam o aquecimento é fazer “bodyweight workout” em casa:",
+    "chunk_ids": [
+      "karate-ivan::c00010"
+    ],
+    "page_numbers": [
+      3
+    ],
+    "token_count": 42,
+    "schema_name": "section",
+    "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+    "document_id": "karate-ivan",
+    "created": "2026-11-30",
+    "updated": "2026-12-08"
+  },
+  {
+    "section_id": "karate-ivan::p011",
+    "ingest_id": "karate-ivan",
+    "ordinal": 11,
+    "title": "https://youtu.be/QALvqNseqOs",
+    "chunk_ids": [
+      "karate-ivan::c00011"
+    ],
+    "page_numbers": [
+      3
+    ],
+    "token_count": 12,
+    "schema_name": "section",
+    "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+    "document_id": "karate-ivan",
+    "created": "2026-11-30",
+    "updated": "2026-12-08"
+  },
+  {
+    "section_id": "karate-ivan::p012",
+    "ingest_id": "karate-ivan",
+    "ordinal": 12,
+    "title": "Treinos específicos para melhorar os pontapés. https://youtu.be/6_yO8ujU8AE https://youtu.be/NCKsj7D72co",
+    "chunk_ids": [
+      "karate-ivan::c00012"
+    ],
+    "page_numbers": [
+      4
+    ],
+    "token_count": 11,
+    "schema_name": "section",
+    "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+    "document_id": "karate-ivan",
+    "created": "2026-11-30",
+    "updated": "2026-12-08"
+  },
+  {
+    "section_id": "karate-ivan::p013",
+    "ingest_id": "karate-ivan",
+    "ordinal": 13,
+    "title": "Murros com resistência: https://www.youtube.com/shorts/0VdcNlxInX8",
+    "chunk_ids": [
+      "karate-ivan::c00013"
+    ],
+    "page_numbers": [
+      4
+    ],
+    "token_count": 32,
+    "schema_name": "section",
+    "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+    "document_id": "karate-ivan",
+    "created": "2026-11-30",
+    "updated": "2026-12-08"
+  },
+  {
+    "section_id": "karate-ivan::p014",
+    "ingest_id": "karate-ivan",
+    "ordinal": 14,
+    "title": "KATA",
+    "chunk_ids": [
+      "karate-ivan::c00016"
+    ],
+    "page_numbers": [
+      4,
+      5
+    ],
+    "token_count": 136,
+    "schema_name": "section",
+    "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+    "document_id": "karate-ivan",
+    "created": "2026-11-30",
+    "updated": "2026-12-08"
+  },
+  {
+    "section_id": "karate-ivan::p015",
+    "ingest_id": "karate-ivan",
+    "ordinal": 15,
+    "title": "KUMITE",
+    "chunk_ids": [
+      "karate-ivan::c00017"
+    ],
+    "page_numbers": [
+      5
+    ],
+    "token_count": 157,
+    "schema_name": "section",
+    "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+    "document_id": "karate-ivan",
+    "created": "2026-11-30",
+    "updated": "2026-12-08"
+  },
+  {
+    "section_id": "karate-ivan::p016",
+    "ingest_id": "karate-ivan",
+    "ordinal": 16,
+    "title": "De 9º Kyu (Cinto Amarelo) para 8º Kyu (Cinto Laranja)",
+    "chunk_ids": [
+      "karate-ivan::c00018"
+    ],
+    "page_numbers": [
+      5,
+      6
+    ],
+    "token_count": 191,
+    "schema_name": "section",
+    "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+    "document_id": "karate-ivan",
+    "created": "2026-11-30",
+    "updated": "2026-12-08"
+  },
+  {
+    "section_id": "karate-ivan::p017",
+    "ingest_id": "karate-ivan",
+    "ordinal": 17,
+    "title": "KIHON",
+    "chunk_ids": [
+      "karate-ivan::c00019"
+    ],
+    "page_numbers": [
+      6
+    ],
+    "token_count": 42,
+    "schema_name": "section",
+    "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+    "document_id": "karate-ivan",
+    "created": "2026-11-30",
+    "updated": "2026-12-08"
+  },
+  {
+    "section_id": "karate-ivan::p018",
+    "ingest_id": "karate-ivan",
+    "ordinal": 18,
+    "title": "(voltar à posição inicial)",
+    "chunk_ids": [
+      "karate-ivan::c00020"
+    ],
+    "page_numbers": [
+      6
+    ],
+    "token_count": 217,
+    "schema_name": "section",
+    "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+    "document_id": "karate-ivan",
+    "created": "2026-11-30",
+    "updated": "2026-12-08"
+  },
+  {
+    "section_id": "karate-ivan::p019",
+    "ingest_id": "karate-ivan",
+    "ordinal": 19,
+    "title": "KATA",
+    "chunk_ids": [
+      "karate-ivan::c00021"
+    ],
+    "page_numbers": [
+      6
+    ],
+    "token_count": 26,
+    "schema_name": "section",
+    "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+    "document_id": "karate-ivan",
+    "created": "2026-11-30",
+    "updated": "2026-12-08"
+  },
+  {
+    "section_id": "karate-ivan::p020",
+    "ingest_id": "karate-ivan",
+    "ordinal": 20,
+    "title": "KUMITE",
+    "chunk_ids": [
+      "karate-ivan::c00022"
+    ],
+    "page_numbers": [
+      6,
+      7
+    ],
+    "token_count": 27,
+    "schema_name": "section",
+    "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+    "document_id": "karate-ivan",
+    "created": "2026-11-30",
+    "updated": "2026-12-08"
+  },
+  {
+    "section_id": "karate-ivan::p021",
+    "ingest_id": "karate-ivan",
+    "ordinal": 21,
+    "title": "Jodan: Primeira forma",
+    "chunk_ids": [
+      "karate-ivan::c00023"
+    ],
+    "page_numbers": [
+      7
+    ],
+    "token_count": 171,
+    "schema_name": "section",
+    "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+    "document_id": "karate-ivan",
+    "created": "2026-11-30",
+    "updated": "2026-12-08"
+  },
+  {
+    "section_id": "karate-ivan::p022",
+    "ingest_id": "karate-ivan",
+    "ordinal": 22,
+    "title": "De 8º Kyu (Cinto Laranja) para 7º Kyu (Cinto Laranja)",
+    "chunk_ids": [
+      "karate-ivan::c00024"
+    ],
+    "page_numbers": [
+      7
+    ],
+    "token_count": 57,
+    "schema_name": "section",
+    "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+    "document_id": "karate-ivan",
+    "created": "2026-11-30",
+    "updated": "2026-12-08"
+  },
+  {
+    "section_id": "karate-ivan::p023",
+    "ingest_id": "karate-ivan",
+    "ordinal": 23,
+    "title": "KIHON",
+    "chunk_ids": [
+      "karate-ivan::c00025"
+    ],
+    "page_numbers": [
+      7,
+      8
+    ],
+    "token_count": 42,
+    "schema_name": "section",
+    "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+    "document_id": "karate-ivan",
+    "created": "2026-11-30",
+    "updated": "2026-12-08"
+  },
+  {
+    "section_id": "karate-ivan::p024",
+    "ingest_id": "karate-ivan",
+    "ordinal": 24,
+    "title": "De 7º Kyu (Cinto Laranja) para 6º Kyu (Cinto Verde)",
+    "chunk_ids": [
+      "karate-ivan::c00026"
+    ],
+    "page_numbers": [
+      8
+    ],
+    "token_count": 65,
+    "schema_name": "section",
+    "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+    "document_id": "karate-ivan",
+    "created": "2026-11-30",
+    "updated": "2026-12-08"
+  },
+  {
+    "section_id": "karate-ivan::p025",
+    "ingest_id": "karate-ivan",
+    "ordinal": 25,
+    "title": "KATA",
+    "chunk_ids": [
+      "karate-ivan::c00027"
+    ],
+    "page_numbers": [
+      8,
+      9
+    ],
+    "token_count": 195,
+    "schema_name": "section",
+    "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+    "document_id": "karate-ivan",
+    "created": "2026-11-30",
+    "updated": "2026-12-08"
+  },
+  {
+    "section_id": "karate-ivan::p026",
+    "ingest_id": "karate-ivan",
+    "ordinal": 26,
+    "title": "KUMITE",
+    "chunk_ids": [
+      "karate-ivan::c00028"
+    ],
+    "page_numbers": [
+      9
+    ],
+    "token_count": 33,
+    "schema_name": "section",
+    "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+    "document_id": "karate-ivan",
+    "created": "2026-11-30",
+    "updated": "2026-12-08"
+  },
+  {
+    "section_id": "karate-ivan::p027",
+    "ingest_id": "karate-ivan",
+    "ordinal": 27,
+    "title": "De 6º Kyu (Cinto Verde) para 5º Kyu (Cinto Verde)",
+    "chunk_ids": [
+      "karate-ivan::c00029"
+    ],
+    "page_numbers": [
+      9,
+      10
+    ],
+    "token_count": 288,
+    "schema_name": "section",
+    "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+    "document_id": "karate-ivan",
+    "created": "2026-11-30",
+    "updated": "2026-12-08"
+  },
+  {
+    "section_id": "karate-ivan::p028",
+    "ingest_id": "karate-ivan",
+    "ordinal": 28,
+    "title": "KARATE DO https://www.youtube.com/watch?v=PydJTlHC2rA&list=PL368D2665D18B900D",
+    "chunk_ids": [
+      "karate-ivan::c00030"
+    ],
+    "page_numbers": [
+      10
+    ],
+    "token_count": 46,
+    "schema_name": "section",
+    "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+    "document_id": "karate-ivan",
+    "created": "2026-11-30",
+    "updated": "2026-12-08"
+  },
+  {
+    "section_id": "karate-ivan::p029",
+    "ingest_id": "karate-ivan",
+    "ordinal": 29,
+    "title": "Jiyu Ippon kumite",
+    "chunk_ids": [
+      "karate-ivan::c00032"
+    ],
+    "page_numbers": [
+      10,
+      11,
+      12,
+      13
+    ],
+    "token_count": 183,
+    "schema_name": "section",
+    "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+    "document_id": "karate-ivan",
+    "created": "2026-11-30",
+    "updated": "2026-12-08"
+  },
+  {
+    "section_id": "karate-ivan::p030",
+    "ingest_id": "karate-ivan",
+    "ordinal": 30,
+    "title": "HEIAN SHODAN",
+    "chunk_ids": [
+      "karate-ivan::c00033"
+    ],
+    "page_numbers": [
+      13,
+      14
+    ],
+    "token_count": 31,
+    "schema_name": "section",
+    "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+    "document_id": "karate-ivan",
+    "created": "2026-11-30",
+    "updated": "2026-12-08"
+  },
+  {
+    "section_id": "karate-ivan::p031",
+    "ingest_id": "karate-ivan",
+    "ordinal": 31,
+    "title": "Bukai (Aplicação da Kata): https://youtu.be/fa50XcWj-yI",
+    "chunk_ids": [
+      "karate-ivan::c00034"
+    ],
+    "page_numbers": [
+      14
+    ],
+    "token_count": 2,
+    "schema_name": "section",
+    "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+    "document_id": "karate-ivan",
+    "created": "2026-11-30",
+    "updated": "2026-12-08"
+  },
+  {
+    "section_id": "karate-ivan::p032",
+    "ingest_id": "karate-ivan",
+    "ordinal": 32,
+    "title": "HEIAN SANDAN",
+    "chunk_ids": [
+      "karate-ivan::c00037"
+    ],
+    "page_numbers": [
+      15
+    ],
+    "token_count": 7,
+    "schema_name": "section",
+    "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+    "document_id": "karate-ivan",
+    "created": "2026-11-30",
+    "updated": "2026-12-08"
+  },
+  {
+    "section_id": "karate-ivan::p033",
+    "ingest_id": "karate-ivan",
+    "ordinal": 33,
+    "title": "Bunkai (aplicação da Kata): https://youtu.be/i10OJIzJTis",
+    "chunk_ids": [
+      "karate-ivan::c00038"
+    ],
+    "page_numbers": [
+      15
+    ],
+    "token_count": 2,
+    "schema_name": "section",
+    "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+    "document_id": "karate-ivan",
+    "created": "2026-11-30",
+    "updated": "2026-12-08"
+  },
+  {
+    "section_id": "karate-ivan::p034",
+    "ingest_id": "karate-ivan",
+    "ordinal": 34,
+    "title": "Bunkai (aplicação da Kata): https://youtu.be/ou-_EU2xE3U",
+    "chunk_ids": [
+      "karate-ivan::c00040"
+    ],
+    "page_numbers": [
+      16
+    ],
+    "token_count": 2,
+    "schema_name": "section",
+    "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+    "document_id": "karate-ivan",
+    "created": "2026-11-30",
+    "updated": "2026-12-08"
+  },
+  {
+    "section_id": "karate-ivan::p035",
+    "ingest_id": "karate-ivan",
+    "ordinal": 35,
+    "title": "Bunkai (aplicação da Kata): https://www.youtube.com/watch?v=bC9dICRVyp4",
+    "chunk_ids": [
+      "karate-ivan::c00042"
+    ],
+    "page_numbers": [
+      16
+    ],
+    "token_count": 5,
+    "schema_name": "section",
+    "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+    "document_id": "karate-ivan",
+    "created": "2026-11-30",
+    "updated": "2026-12-08"
+  },
+  {
+    "section_id": "karate-ivan::p036",
+    "ingest_id": "karate-ivan",
+    "ordinal": 36,
+    "title": "1 - Ichi (Diz-se: Ich) 2 - Ni",
+    "chunk_ids": [
+      "karate-ivan::c00043"
+    ],
+    "page_numbers": [
+      16
+    ],
+    "token_count": 11,
+    "schema_name": "section",
+    "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+    "document_id": "karate-ivan",
+    "created": "2026-11-30",
+    "updated": "2026-12-08"
+  },
+  {
+    "section_id": "karate-ivan::p037",
+    "ingest_id": "karate-ivan",
+    "ordinal": 37,
+    "title": "POSIÇÕES",
+    "chunk_ids": [
+      "karate-ivan::c00044"
+    ],
+    "page_numbers": [
+      16,
+      17
+    ],
+    "token_count": 44,
+    "schema_name": "section",
+    "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+    "document_id": "karate-ivan",
+    "created": "2026-11-30",
+    "updated": "2026-12-08"
+  },
+  {
+    "section_id": "karate-ivan::p038",
+    "ingest_id": "karate-ivan",
+    "ordinal": 38,
+    "title": "Sobre Gichin Funakoshi https://www.scribd.com/document/39530910/KARATE-DO-Gichin-Funakoshi",
+    "chunk_ids": [
+      "karate-ivan::c00045"
+    ],
+    "page_numbers": [
+      18
+    ],
+    "token_count": 10,
+    "schema_name": "section",
+    "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+    "document_id": "karate-ivan",
+    "created": "2026-11-30",
+    "updated": "2026-12-08"
+  },
+  {
+    "section_id": "karate-ivan::p039",
+    "ingest_id": "karate-ivan",
+    "ordinal": 39,
+    "title": "https://skpeniche.wixsite.com/skpeniche-pt https://skiportugal.pt/ https://www.skifworld.com/",
+    "chunk_ids": [
+      "karate-ivan::c00046",
+      "karate-ivan::c00047"
+    ],
+    "page_numbers": [
+      18
+    ],
+    "token_count": 17,
+    "schema_name": "section",
+    "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+    "document_id": "karate-ivan",
+    "created": "2026-11-30",
+    "updated": "2026-12-08"
+  }
+]

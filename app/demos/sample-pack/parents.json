@@ -1,0 +1,948 @@
+[
+  {
+    "schema_name": "ingestable",
+    "primary_key": "filepath",
+    "slug": "karate-ivan",
+    "ingest_id": "karate-ivan",
+    "gallery_id": "karate-ivan",
+    "sections": [
+      {
+        "section_id": "karate-ivan::p000",
+        "ingest_id": "karate-ivan",
+        "ordinal": 0,
+        "title": "SKIF-Europa: https://www.skifeu.com/152620795_6.html SKIF-Bélgica: https://www.skifb.be/wp-content/uploads/2022/02/exam…",
+        "chunk_ids": [
+          "karate-ivan::c00000"
+        ],
+        "page_numbers": [
+          1
+        ],
+        "text": "APONTAMENTOS DE IVAN CRINER DA CUNHA\n\nEstes são apontamentos do meu percurso no Karate que vão sendo escritos à medida que vou aprendendo e precisando. Não são apontamentos exaustivos nem sequer completos, pois no geral é a minha memória muscular que tem de funcionar, mas são apontamentos para servir de cábulas e estruturar e ordenar tudo na minha cabeça.\n\nA Federação é a mesma (SKIF), mas os critérios avaliados em exame variam muito de país para país, ou até de clube para clube em Portugal(?). Sendo assim, o que se encontra na Internet relativo ao SKIF-Irlanda, ou SKIF-Bélgica, ou SKIF-USA, ou até SKIF-Europa não se aplica aos futuros exames que irei fazer.",
+        "token_count": 112,
+        "schema_name": "section",
+        "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+        "document_id": "karate-ivan",
+        "created": "2026-11-30",
+        "updated": "2026-12-08"
+      },
+      {
+        "section_id": "karate-ivan::p001",
+        "ingest_id": "karate-ivan",
+        "ordinal": 1,
+        "title": "AS MINHAS MILESTONES",
+        "chunk_ids": [
+          "karate-ivan::c00001"
+        ],
+        "page_numbers": [
+          1
+        ],
+        "text": "SKIF-Europa: https://www.skifeu.com/152620795_6.html SKIF-Bélgica: https://www.skifb.be/wp-content/uploads/2022/02/examenprogramma_frans-1-2.pdf SKIF-Irlanda: https://www.ski-ireland.com/syllabus.pdf SKIF-USA: https://skifusa.org/download/skif-kyu-and-dan-examination-requirements-training-manual/\n\nSendo assim, é preciso ouvir o que o Sensei vai dizendo nos treinos sobre como serão os nossos exames, e escrever aqui para não me esquecer.\n\nO que interessa reter é que entre o SKIF e o JKA por exemplo, há pequenos pormenores que mudam por exemplo nas katas, por isso ao ver vídeos no youtube, etc, ter isso em atenção e dar prioridade aos conteúdos do SKIF.",
+        "token_count": 76,
+        "schema_name": "section",
+        "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+        "document_id": "karate-ivan",
+        "created": "2026-11-30",
+        "updated": "2026-12-08"
+      },
+      {
+        "section_id": "karate-ivan::p002",
+        "ingest_id": "karate-ivan",
+        "ordinal": 2,
+        "title": "SAUDAÇÃO DO INÍCIO DO TREINO",
+        "chunk_ids": [
+          "karate-ivan::c00002"
+        ],
+        "page_numbers": [
+          1
+        ],
+        "text": "AS MINHAS MILESTONES\n\nComecei em Setembro de 2022. Exame para cinto amarelo dia 24 de Fevereiro de 2023. 5 meses depois de começar.",
+        "token_count": 23,
+        "schema_name": "section",
+        "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+        "document_id": "karate-ivan",
+        "created": "2026-11-30",
+        "updated": "2026-12-08"
+      },
+      {
+        "section_id": "karate-ivan::p003",
+        "ingest_id": "karate-ivan",
+        "ordinal": 3,
+        "title": "TERMOS COMUNS A DECORAR",
+        "chunk_ids": [
+          "karate-ivan::c00003"
+        ],
+        "page_numbers": [
+          1,
+          2
+        ],
+        "text": "SAUDAÇÃO DO INÍCIO DO TREINO\n\nSHOMEN NI… REI = Saudar a essencia infinita SENSEI NI… REI = Saudar o Sensei (Professor) OTAGAI NI… REI = Saudação mútua",
+        "token_count": 27,
+        "schema_name": "section",
+        "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+        "document_id": "karate-ivan",
+        "created": "2026-11-30",
+        "updated": "2026-12-08"
+      },
+      {
+        "section_id": "karate-ivan::p004",
+        "ingest_id": "karate-ivan",
+        "ordinal": 4,
+        "title": "Shizen-tai or yoi-dachi: natural body stance Choku-Zuki: Straight Punch, while in yoi-dachi",
+        "chunk_ids": [
+          "karate-ivan::c00004"
+        ],
+        "page_numbers": [
+          2
+        ],
+        "text": "Hidari: Esquerda Migi: Direita\n\nJodan: Upper level, ao nível do queixo/cara Chudan: middle level, ao nível do peito Gedan: Lower level, ao nível da barriga/cintura\n\nTsuki ou Zuki https://youtu.be/-BLrnZaj_TE?t=49 Tsuki é para dizer murro numa só palavra Zuki é para dizer murro com conjunto com outra palavra",
+        "token_count": 47,
+        "schema_name": "section",
+        "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+        "document_id": "karate-ivan",
+        "created": "2026-11-30",
+        "updated": "2026-12-08"
+      },
+      {
+        "section_id": "karate-ivan::p005",
+        "ingest_id": "karate-ivan",
+        "ordinal": 5,
+        "title": "Zenkutsu-dachi Kokutsu-dachi",
+        "chunk_ids": [
+          "karate-ivan::c00005"
+        ],
+        "page_numbers": [
+          2
+        ],
+        "text": "Shizen-tai or yoi-dachi: natural body stance Choku-Zuki: Straight Punch, while in yoi-dachi",
+        "token_count": 12,
+        "schema_name": "section",
+        "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+        "document_id": "karate-ivan",
+        "created": "2026-11-30",
+        "updated": "2026-12-08"
+      },
+      {
+        "section_id": "karate-ivan::p006",
+        "ingest_id": "karate-ivan",
+        "ordinal": 6,
+        "title": "Age-Uke Soto-Uke Uchi-Uke Shuto-Uke",
+        "chunk_ids": [
+          "karate-ivan::c00006"
+        ],
+        "page_numbers": [
+          2
+        ],
+        "text": "Zenkutsu-dachi Kokutsu-dachi\n\nOi-Zuki: Murro em Zenkutsu-dachi, com o mesmo braço que a perna que está para a frente Gyaku-Zuki: Murro em Zenkutsu-dachi, com o braço oposto que a perna que está para a frente",
+        "token_count": 34,
+        "schema_name": "section",
+        "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+        "document_id": "karate-ivan",
+        "created": "2026-11-30",
+        "updated": "2026-12-08"
+      },
+      {
+        "section_id": "karate-ivan::p007",
+        "ingest_id": "karate-ivan",
+        "ordinal": 7,
+        "title": "Mais termos a aprender neste glossário: http://shotokankaratecsl.com/Info%20-%20GLOSSARY.html",
+        "chunk_ids": [
+          "karate-ivan::c00007"
+        ],
+        "page_numbers": [
+          2,
+          3
+        ],
+        "text": "Age-Uke Soto-Uke Uchi-Uke Shuto-Uke\n\nHajime: Começar e fazer à nossa velocidade sem contagem do Sensei Yame: Parar e voltar à posição inicial Mawate: Virar Sagaro: Fazer os movimentos para trás\n\nMoro te gedan barai ou ryoan gamae: Braços para o lado em Zenkutsu-dachi\n\nGedan Barai Kamae Te: Gedan Barai Zenkutsu-dachi em posição de espera. Quando é Kihon, é para a frente. Quando é Kumite, é para trás. Sem indicação, será sempre Hidari, pé direito para trás, e mão esquerda para baixo.",
+        "token_count": 81,
+        "schema_name": "section",
+        "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+        "document_id": "karate-ivan",
+        "created": "2026-11-30",
+        "updated": "2026-12-08"
+      },
+      {
+        "section_id": "karate-ivan::p008",
+        "ingest_id": "karate-ivan",
+        "ordinal": 8,
+        "title": "AQUECIMENTO",
+        "chunk_ids": [
+          "karate-ivan::c00008"
+        ],
+        "page_numbers": [
+          3
+        ],
+        "text": "Mais termos a aprender neste glossário: http://shotokankaratecsl.com/Info%20-%20GLOSSARY.html",
+        "token_count": 7,
+        "schema_name": "section",
+        "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+        "document_id": "karate-ivan",
+        "created": "2026-11-30",
+        "updated": "2026-12-08"
+      },
+      {
+        "section_id": "karate-ivan::p009",
+        "ingest_id": "karate-ivan",
+        "ordinal": 9,
+        "title": "EXERCÍCIOS A FAZER EM CASA",
+        "chunk_ids": [
+          "karate-ivan::c00009"
+        ],
+        "page_numbers": [
+          3
+        ],
+        "text": "AQUECIMENTO\n\nO aquecimento que fazemos nos treinos é bastante completo e por essa razão às vezes leva quase 20 ou 25min.\n\nEste vídeo serve só de referência/exemplo: https://youtu.be/bUpJpB-59cQ\n\nEste vídeo é uma abordagem diferente de outros exercícios a adicionar ao aquecimento: https://youtu.be/PQ6KC4eFCrg Mas na realidade não é muito mais do que já fazemos nos treinos, tem é algumas coisas mais de “plyometrics”",
+        "token_count": 62,
+        "schema_name": "section",
+        "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+        "document_id": "karate-ivan",
+        "created": "2026-11-30",
+        "updated": "2026-12-08"
+      },
+      {
+        "section_id": "karate-ivan::p010",
+        "ingest_id": "karate-ivan",
+        "ordinal": 10,
+        "title": "Outros exercícios que complementam o aquecimento é fazer “bodyweight workout” em casa:",
+        "chunk_ids": [
+          "karate-ivan::c00010"
+        ],
+        "page_numbers": [
+          3
+        ],
+        "text": "EXERCÍCIOS A FAZER EM CASA\n\nEm casa podemos obviamente fazer qualquer uma das coisas que fazemos nos treinos, seja kihon, ou katas, ou formas de kihon hippon por exemplo.\n\nTreino oficial da SKIF durante a pandemia para fazer em casa: https://www.youtube.com/watch?v=fsrcDNW5AYY&list=PLubWus-vLn_-pBfUrQCfzJj8LcAvO2P Zm",
+        "token_count": 42,
+        "schema_name": "section",
+        "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+        "document_id": "karate-ivan",
+        "created": "2026-11-30",
+        "updated": "2026-12-08"
+      },
+      {
+        "section_id": "karate-ivan::p011",
+        "ingest_id": "karate-ivan",
+        "ordinal": 11,
+        "title": "https://youtu.be/QALvqNseqOs",
+        "chunk_ids": [
+          "karate-ivan::c00011"
+        ],
+        "page_numbers": [
+          3
+        ],
+        "text": "Outros exercícios que complementam o aquecimento é fazer “bodyweight workout” em casa:",
+        "token_count": 12,
+        "schema_name": "section",
+        "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+        "document_id": "karate-ivan",
+        "created": "2026-11-30",
+        "updated": "2026-12-08"
+      },
+      {
+        "section_id": "karate-ivan::p012",
+        "ingest_id": "karate-ivan",
+        "ordinal": 12,
+        "title": "Treinos específicos para melhorar os pontapés. https://youtu.be/6_yO8ujU8AE https://youtu.be/NCKsj7D72co",
+        "chunk_ids": [
+          "karate-ivan::c00012"
+        ],
+        "page_numbers": [
+          4
+        ],
+        "text": "https://youtu.be/QALvqNseqOs\n\nOu um sessão de cardio com exercícios de karate: https://youtu.be/JBeAcWzwdKw",
+        "token_count": 11,
+        "schema_name": "section",
+        "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+        "document_id": "karate-ivan",
+        "created": "2026-11-30",
+        "updated": "2026-12-08"
+      },
+      {
+        "section_id": "karate-ivan::p013",
+        "ingest_id": "karate-ivan",
+        "ordinal": 13,
+        "title": "Murros com resistência: https://www.youtube.com/shorts/0VdcNlxInX8",
+        "chunk_ids": [
+          "karate-ivan::c00013"
+        ],
+        "page_numbers": [
+          4
+        ],
+        "text": "Treinos específicos para melhorar os pontapés. https://youtu.be/6_yO8ujU8AE https://youtu.be/NCKsj7D72co\n\nNeste caso para Yoko Geri Kekome: https://youtu.be/WrQ1pd6iwg4?si=TZ2LOzFJN2mBy2OI&t=83 https://youtu.be/cbCrdt6TvZ4 https://youtu.be/NCKsj7D72co?si=eKmPQ4kKgMehXCcv&t=269 https://www.youtube.com/shorts/a1pgixvOV70 Isto são exercícios para fazer por exemplo enquanto estou a cozinhar, agarrado ao balcão.",
+        "token_count": 32,
+        "schema_name": "section",
+        "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+        "document_id": "karate-ivan",
+        "created": "2026-11-30",
+        "updated": "2026-12-08"
+      },
+      {
+        "section_id": "karate-ivan::p014",
+        "ingest_id": "karate-ivan",
+        "ordinal": 14,
+        "title": "KATA",
+        "chunk_ids": [
+          "karate-ivan::c00016"
+        ],
+        "page_numbers": [
+          4,
+          5
+        ],
+        "text": "KIHON\n\n3 Zenkutsu-dachi Chudan oi-zuki, e Mawate - 3 Zenkutsu-dachi Chudan Gyaku-Zuki - 3 Zenkutsu-dachi Age-Uke, e Sagaro - 3 Zenkutsu-dachi Soto-Uke, e Mawate - Moro te gedan barai (Braços para o lado) - 2 Zenkutsu-dachi Mae-Geri, e Mawate - 2 Zenkutsu-dachi Mae Geri outra vez, e Mawate - Mudar de Zenkutsu-dachi para Kiba-Dachi com o pé de trás a recuar para a posição - 2 yoko geri keage, e Mawate (que neste em kiba dachi é só virar a cabeça) - 2 yoko geri keage e Hajime (voltar à posição inicial)\n\nNão me lembro se também fiz Mawashi-Geri e yoko geri kekomi - Não há espaço no dojo/tatame para 5 passos, por isso fazemos entre 3 e 2. - Fiz o Kihon com todos (éramos uns 6 ou 7) do treino a fazer o mesmo",
+        "token_count": 136,
+        "schema_name": "section",
+        "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+        "document_id": "karate-ivan",
+        "created": "2026-11-30",
+        "updated": "2026-12-08"
+      },
+      {
+        "section_id": "karate-ivan::p015",
+        "ingest_id": "karate-ivan",
+        "ordinal": 15,
+        "title": "KUMITE",
+        "chunk_ids": [
+          "karate-ivan::c00017"
+        ],
+        "page_numbers": [
+          5
+        ],
+        "text": "KATA\n\nFiz a Taikyoku Shodan - Fiz sozinho e sem contagem do Sensei - No início pensava que a Taikyoku Shodan era só para aprender coordenação e a movimentar, e que para exame ia fazer a Heian-Shodan e ao longo dos treinos é que percebi que era essa que ia fazer em exame.\n\nNesta altura em que fiz o exame, já sabia fazer a Taikyoku Shodan, Heian Shodan, Heian Nidan, Heian Sandan, Heian Yondan e ainda só o início da Heian Godan.\n\nÓbvio que sabia apenas os movimentos, a “coreografia”, e que cada um dos\n\nmovimentos ainda tinha de ser optimizado, mas isso permitia-me ao longo dos treinos fazer as katas com os outros e optimizar os movimentos, nos pormenores como a posição do dedo do pé em zenkutsu-dachi, ou a forma como o braço desce no Soto-Uke, em vez de ainda aprender o básico e andar feito barata tonta sem saber o que estava a fazer.",
+        "token_count": 157,
+        "schema_name": "section",
+        "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+        "document_id": "karate-ivan",
+        "created": "2026-11-30",
+        "updated": "2026-12-08"
+      },
+      {
+        "section_id": "karate-ivan::p016",
+        "ingest_id": "karate-ivan",
+        "ordinal": 16,
+        "title": "De 9º Kyu (Cinto Amarelo) para 8º Kyu (Cinto Laranja)",
+        "chunk_ids": [
+          "karate-ivan::c00018"
+        ],
+        "page_numbers": [
+          5,
+          6
+        ],
+        "text": "KUMITE\n\nSanbon kumite (San = 3, por isso são 3 passos):\n\nPrimeira forma em hidari:\n\nhttps://www.youtube.com/watch?v=m84Vl08lVL4 - https://www.youtube.com/watch?v=y4xJ5D2KFxA -\n\nAtaque: Jodan-Zuki, Chodan-Zuki, Mae-Geri - Defesa: Age-Uke, Soto-Uke, Gedan-Barai e contra-ataque Gyaku-Zuki - Começamos com saudação,\n\nDepois aquele que foi indicado pelo Sensei para atacar começa com Gedan Barai Kamae Te e diz ao outro o que vai fazer (Jodan-Zuki, Chodan-Zuki, Mae-Geri)\n\nQuando o outro dizer Oss, o atacante começa. - No final, saudação e depois o atacante passa a defender - Eu, cinto branco, fiz com um cinto laranja, por isso eu fiz a primeira forma, ou seja só fiz isto 1 vez, mas para o exame do cinto laranja, fiz de atacante 3 vezes para ele fazer as três formas, onde também fiz Mawashi-Geri e Yoko-Geri-Kekomi.\n\nNão fizemos Gohon Kumite (Go = 5, por isso 5 passos),\n\nPrimeiro:\n\n5 ataques em Jodan-Zuki - 5 defesas em Age-Uke, e contra-ataque Chudan Gyaku-Zuki\n\nSegundo:\n\n5 ataques em Chodan-Zuki - 5 defesas em Soto-Uke, e contra-ataque Chudan Gyaku-Zuki\n\nNo geral, segundo os documentos do SKIF Europa e outros nos quais me baseava muito, fazemos uma kata mais básica, mas fazemos kumite mais avançado.",
+        "token_count": 191,
+        "schema_name": "section",
+        "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+        "document_id": "karate-ivan",
+        "created": "2026-11-30",
+        "updated": "2026-12-08"
+      },
+      {
+        "section_id": "karate-ivan::p017",
+        "ingest_id": "karate-ivan",
+        "ordinal": 17,
+        "title": "KIHON",
+        "chunk_ids": [
+          "karate-ivan::c00019"
+        ],
+        "page_numbers": [
+          6
+        ],
+        "text": "De 9º Kyu (Cinto Amarelo) para 8º Kyu (Cinto Laranja)\n\nPara não fazer o exame sozinho durante o treino em Peniche, o sensei convidou-me a ir até ao treino nas Caldas da Rainha onde iria haver outros que também iam a exame.",
+        "token_count": 42,
+        "schema_name": "section",
+        "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+        "document_id": "karate-ivan",
+        "created": "2026-11-30",
+        "updated": "2026-12-08"
+      },
+      {
+        "section_id": "karate-ivan::p018",
+        "ingest_id": "karate-ivan",
+        "ordinal": 18,
+        "title": "(voltar à posição inicial)",
+        "chunk_ids": [
+          "karate-ivan::c00020"
+        ],
+        "page_numbers": [
+          6
+        ],
+        "text": "KIHON\n\n3 Zenkutsu-dachi Chudan oi-zuki, Mawate - 3 Zenkutsu-dachi Chudan Gyaku-Zuki, Mawate, Gedan Barai - 3 Zenkutsu-dachi NihonTsuki, Mawate, 3 Zenkutsu-dachi NihonTsuki - 3 Zenkutsu-dachi Age-Uke com Gyaku-Zuki mas quase todos fizemos Mawate e fizemos 3 de volta… e não era para fazer, por isso repetimos\n\n3 Zenkutsu-dachi Age-Uke com Gyaku-Zuki, Sagaro - 3 Zenkutsu-dachi Age-Uke com Gyaku-Zuki, Mawate, Gedan Barai - 3 Zenkutsu-dachi Soto-Uke com YokoEnpiuchi, Sagaro - 3 Zenkutsu-dachi Soto-Uke com YokoEnpiuchi, Mawate, Gedan Barai - 3 Zenkutsu-dachi Uchi-Uke com Gyaku-Zuki, Sagaro - 3 Zenkutsu-dachi Uchi-Uke com Gyaku-Zuki, Mawate, Gedan Barai - 3 Zenkutsu-dachi Shoto-Uke com Gyaku-Zuki, Sagaro - 3 Zenkutsu-dachi Shoto-Uke com Gyaku-Zuki, Mawate, Gedan Barai - Moro te gedan barai (Braços para o lado) - 2 Zenkutsu-dachi Mae-Geri com Mawashi-Geri com a outra perna virar à frente, Mawate - 2 Zenkutsu-dachi Mae Geri com Mawashi-Geri com a outra perna virar à frente, Mawate - Mudar de Zenkutsu-dachi para Kiba-Dachi com o pé de trás a recuar para a posição - Moro te gedan barai (Braços para o lado) - 2 yoko geri keage com Yoko Ke komi com a outra perna virar à frente, Mawate (que neste em kiba dachi é só virar a cabeça)\n\n2 yoko geri keage com Yoko Ke komi com a outra perna virar à frente, Mawate e Hajime",
+        "token_count": 217,
+        "schema_name": "section",
+        "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+        "document_id": "karate-ivan",
+        "created": "2026-11-30",
+        "updated": "2026-12-08"
+      },
+      {
+        "section_id": "karate-ivan::p019",
+        "ingest_id": "karate-ivan",
+        "ordinal": 19,
+        "title": "KATA",
+        "chunk_ids": [
+          "karate-ivan::c00021"
+        ],
+        "page_numbers": [
+          6
+        ],
+        "text": "(voltar à posição inicial)\n\nFiz o Kihon com todos (éramos 4 amarelos e 1 branco) - Tenho de ter mais atenção ao kiai… nem sempre sai.",
+        "token_count": 26,
+        "schema_name": "section",
+        "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+        "document_id": "karate-ivan",
+        "created": "2026-11-30",
+        "updated": "2026-12-08"
+      },
+      {
+        "section_id": "karate-ivan::p020",
+        "ingest_id": "karate-ivan",
+        "ordinal": 20,
+        "title": "KUMITE",
+        "chunk_ids": [
+          "karate-ivan::c00022"
+        ],
+        "page_numbers": [
+          6,
+          7
+        ],
+        "text": "KATA\n\nFiz a Heian-Shodan - Fizemos os 4 amarelos ao mesmo tempo e sem contagem do Sensei\n\nPenso que não há grande coisa a apontar nesta kata.",
+        "token_count": 27,
+        "schema_name": "section",
+        "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+        "document_id": "karate-ivan",
+        "created": "2026-11-30",
+        "updated": "2026-12-08"
+      },
+      {
+        "section_id": "karate-ivan::p021",
+        "ingest_id": "karate-ivan",
+        "ordinal": 21,
+        "title": "Jodan: Primeira forma",
+        "chunk_ids": [
+          "karate-ivan::c00023"
+        ],
+        "page_numbers": [
+          7
+        ],
+        "text": "KUMITE\n\nSanbon kumite (San = 3, por isso são 3 passos):\n\nPrimeira forma em hidari:\n\nAtaque: Jodan-Zuki, Chodan-Zuki, Mae-Geri - Defesa: Age-Uke, Soto-Uke, Gedan-Barai e contra-ataque Gyaku-Zuki - Começamos com saudação,\n\nDepois aquele que foi indicado pelo Sensei para atacar começa com Gedan Barai Kamae Te e diz ao outro o que vai fazer (Jodan-Zuki, Chodan-Zuki, Mae-Geri)\n\nQuando o outro dizer Oss, o atacante começa. - No final, saudação e depois o atacante passa a defender\n\nSegunda forma em Hidari:\n\nAtaque: Jodan-Zuki, Chodan-Zuki, Mae-Geri - Defesa: Age-Uke, Uchi-Uke, Gyaku-Gedan-Barai e contra-ataque oi-Zuki\n\nTerceira forma em Hidari:\n\nAtaque: Jodan-Zuki, Chodan-Zuki, Mae-Geri - Defesa: haiwan-uke, morote-uke, Sukui Uke e contra-ataque Gyaku-Zuki\n\nA minha terceira forma não tem sido bem feita com os pés, pois em vez de\n\nKokutsu Dachi fico em Zenkutsu Dachi, e não sei mas assumo que fiz o mesmo durante o exame. O sensei não disse nada sobre isso mas disse que temos de melhorar para o próximo exame.\n\nKihon Ippon kumite\n\n- Chudan: Primeira forma - Maegeri: Primeira forma",
+        "token_count": 171,
+        "schema_name": "section",
+        "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+        "document_id": "karate-ivan",
+        "created": "2026-11-30",
+        "updated": "2026-12-08"
+      },
+      {
+        "section_id": "karate-ivan::p022",
+        "ingest_id": "karate-ivan",
+        "ordinal": 22,
+        "title": "De 8º Kyu (Cinto Laranja) para 7º Kyu (Cinto Laranja)",
+        "chunk_ids": [
+          "karate-ivan::c00024"
+        ],
+        "page_numbers": [
+          7
+        ],
+        "text": "Jodan: Primeira forma\n\nComo algures a seguir ao primeiro exame o Sensei enviou um pdf do SKIF-Portugal com o que sai em cada exame, então foi mais fácil treinar especificamente o que ia sair. No entanto, continuo a treinar as katas até à Heian-Godan, e já faço as 4 formas de Kihon ippon de Jodan, Chudan, Maegeri.",
+        "token_count": 57,
+        "schema_name": "section",
+        "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+        "document_id": "karate-ivan",
+        "created": "2026-11-30",
+        "updated": "2026-12-08"
+      },
+      {
+        "section_id": "karate-ivan::p023",
+        "ingest_id": "karate-ivan",
+        "ordinal": 23,
+        "title": "KIHON",
+        "chunk_ids": [
+          "karate-ivan::c00025"
+        ],
+        "page_numbers": [
+          7,
+          8
+        ],
+        "text": "De 8º Kyu (Cinto Laranja) para 7º Kyu (Cinto Laranja)\n\nDia 17 de Maio de 2024 Depois de uma semana inteira de dores de coxis(?) / Ciática(?) Parei a meio de um treino e faltei ao treino anterior ao treino do exame.",
+        "token_count": 42,
+        "schema_name": "section",
+        "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+        "document_id": "karate-ivan",
+        "created": "2026-11-30",
+        "updated": "2026-12-08"
+      },
+      {
+        "section_id": "karate-ivan::p024",
+        "ingest_id": "karate-ivan",
+        "ordinal": 24,
+        "title": "De 7º Kyu (Cinto Laranja) para 6º Kyu (Cinto Verde)",
+        "chunk_ids": [
+          "karate-ivan::c00026"
+        ],
+        "page_numbers": [
+          8
+        ],
+        "text": "KUMITE\n\nKihon Ippon kumite\n\nHidari Jodan: 1ª e 2ª forma - Hidari Chudan: 1ª e 2ª forma - Hidari Maegeri: 1ª e 2ª forma - Hidari Yokogeri: 1ª forma - Hidari Mawashigeri: 1ª forma - Migi Jodan: 1ª e 2ª forma - Migi Chudan: 1ª e 2ª forma - Migi Maegeri: 1ª e 2ª forma - Migi Yokogeri: 1ª forma - Migi Mawashigeri: 1ª forma",
+        "token_count": 65,
+        "schema_name": "section",
+        "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+        "document_id": "karate-ivan",
+        "created": "2026-11-30",
+        "updated": "2026-12-08"
+      },
+      {
+        "section_id": "karate-ivan::p025",
+        "ingest_id": "karate-ivan",
+        "ordinal": 25,
+        "title": "KATA",
+        "chunk_ids": [
+          "karate-ivan::c00027"
+        ],
+        "page_numbers": [
+          8,
+          9
+        ],
+        "text": "De 7º Kyu (Cinto Laranja) para 6º Kyu (Cinto Verde)\n\nFiz o exame no dia 7 de Dezembro 2024. A partir do exame para 6ªkyu, os exames já não são feitos no nosso dojo com o nosso sensei, mas sim frente a vários senseis. No meu caso, calhou fazer o exame no treino regional nas Caldas da Rainha.\n\nTinhamos o Sensei João Baptista (que não estava com muita atenção e mais focado no telemóvel), o Sensei José Mil-Homens que era quem estava a tomar apontamentos, e o nosso Sensei Fernando Fidalgo que era quem falava mais connosco.\n\nÉramos 7 pessoas a fazer exame. Um miúdo para 6ºKyu mas exame para crianças por isso kihon diferente e a heian nidan. Eu e o Marcos (filho da Isalinda) para 6ºKyu. A Viviana para segundo castanho. Outras 2 miúdas para segundo castanho. E mais uma miúda de azul para castanho.\n\nQuando acabou o exame e saí, o Sensei João Baptista disse-me a rir “para a próxima, menos nervoso”, ou algo do género.\n\nKIHON Fizemos o que está no PDF. O nosso sensei acabou por explicar quais eram cada um dos movimentos a fazer para cada uma das graduações.",
+        "token_count": 195,
+        "schema_name": "section",
+        "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+        "document_id": "karate-ivan",
+        "created": "2026-11-30",
+        "updated": "2026-12-08"
+      },
+      {
+        "section_id": "karate-ivan::p026",
+        "ingest_id": "karate-ivan",
+        "ordinal": 26,
+        "title": "KUMITE",
+        "chunk_ids": [
+          "karate-ivan::c00028"
+        ],
+        "page_numbers": [
+          9
+        ],
+        "text": "KATA\n\nFiz a Heian-Sandan\n\nNesta altura, ainda não fazia bem a viragem que é lenta e envolve a rotação da anca. De resto, já me sentia confiante com tudo o resto da kata.",
+        "token_count": 33,
+        "schema_name": "section",
+        "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+        "document_id": "karate-ivan",
+        "created": "2026-11-30",
+        "updated": "2026-12-08"
+      },
+      {
+        "section_id": "karate-ivan::p027",
+        "ingest_id": "karate-ivan",
+        "ordinal": 27,
+        "title": "De 6º Kyu (Cinto Verde) para 5º Kyu (Cinto Verde)",
+        "chunk_ids": [
+          "karate-ivan::c00029"
+        ],
+        "page_numbers": [
+          9,
+          10
+        ],
+        "text": "KUMITE\n\nKihon Ippon kumite\n\nHidari Jodan: 1ª, 2ª, 3ª e 4ª formas - Hidari Chudan: 1ª, 2ª, 3ª e 4ª formas - Hidari Maegeri: 1ª, 2ª, 3ª e 4ª formas - Hidari Yokogeri: 1ª e 2ª formas - Hidari Mawashigeri: 1ª e 2ª formas\n\nIsto é considerado o Kihon Ippon completo, pelo menos para exame, pois na realidade como podemos ver na lista mais abaixo, existem até 6 formas para cada.\n\nFiz com o Marcos, filho da Isalinda, que também fez exame para o 6ºKyu. Enganei-me quando ia fazer 3ªforma de Chudan, e fiz a 4ª, por isso depois fiz a 3ª e repeti a 4ª. O Marcos também se enganou na ordem, acho que no Maegeri.\n\nCom estes dois enganos na ordem, acabámos por ser os últimos a acabar o Kihon Ippon.\n\nNesta altura já sabia fazer até à Heian Godan, mas deixei de treinar as katas frequentemente pois raramente as fazia nos treinos e acabava por decorar certos movimentos de forma errada.\n\nA partir daqui foi quando comecei a ter mais graduação do que o Benjamim, pois eu passei a Verde, enquanto ele passou a Laranja/Verde, pois continua a fazer o programa das crianças que é até aos 13 anos. Embora ele já esteja no karate há 3 anos e eu há 2. Só com 14 é que passam a fazer o exame dos adultos. No entanto há algumas crianças com 11, ou 12 anos que já são grandes e altas e que começam logo a treinar com os adultos e a fazer exames de adultos, por isso talvez o Benjamim que já vai aos treinos de adultos nos dias que está comigo, passe a fazer exames de adultos mais cedo do que os 14 anos.",
+        "token_count": 288,
+        "schema_name": "section",
+        "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+        "document_id": "karate-ivan",
+        "created": "2026-11-30",
+        "updated": "2026-12-08"
+      },
+      {
+        "section_id": "karate-ivan::p028",
+        "ingest_id": "karate-ivan",
+        "ordinal": 28,
+        "title": "KARATE DO https://www.youtube.com/watch?v=PydJTlHC2rA&list=PL368D2665D18B900D",
+        "chunk_ids": [
+          "karate-ivan::c00030"
+        ],
+        "page_numbers": [
+          10
+        ],
+        "text": "De 6º Kyu (Cinto Verde) para 5º Kyu (Cinto Verde)\n\nNa teoria será algures em Junho ou Julho 2025….. O próximo treino internacional com o Kancho será dia 1 de Maio, mas é muito cedo para fazer exame, por isso deverá ser no próximo treino regional.",
+        "token_count": 46,
+        "schema_name": "section",
+        "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+        "document_id": "karate-ivan",
+        "created": "2026-11-30",
+        "updated": "2026-12-08"
+      },
+      {
+        "section_id": "karate-ivan::p029",
+        "ingest_id": "karate-ivan",
+        "ordinal": 29,
+        "title": "Jiyu Ippon kumite",
+        "chunk_ids": [
+          "karate-ivan::c00032"
+        ],
+        "page_numbers": [
+          10,
+          11,
+          12,
+          13
+        ],
+        "text": "KUMITE\n\nGohon kumite\n\nhttps://youtu.be/m3M6tdpoEUw\n\nSanbon kumite\n\nPrimeira forma\n\nhttps://www.youtube.com/watch?v=m84Vl08lVL4 - https://www.youtube.com/watch?v=y4xJ5D2KFxA\n\nSegunda forma\n\nhttps://youtu.be/m84Vl08lVL4?t=176 - https://youtu.be/6GBmwnQDyec?t=26\n\nTerceira forma\n\nhttps://youtu.be/6GBmwnQDyec?t=39 - https://youtu.be/vLh0VxjiBkA?t=19\n\nQuarta forma\n\nhttps://youtu.be/vLh0VxjiBkA?t=80\n\nQuinta forma\n\nhttps://youtu.be/vLh0VxjiBkA?t=143\n\nKihon Ippon kumite\n\nPrimeira forma: Jodan\n\nhttps://youtu.be/pkEJzp7abiA?t=6 - https://youtu.be/L0wu2Xo87Qg?t=57\n\nSegunda forma: Jodan\n\nhttps://youtu.be/pkEJzp7abiA?t=36 - https://youtu.be/L0wu2Xo87Qg?t=79 - https://youtu.be/L0wu2Xo87Qg?t=597\n\nTerceira forma: Jodan\n\nhttps://youtu.be/pkEJzp7abiA?t=73 - https://youtu.be/L0wu2Xo87Qg?t=99 - https://youtu.be/L0wu2Xo87Qg?t=650 - https://youtu.be/L0wu2Xo87Qg?t=973\n\nQuarta forma: Jodan\n\nhttps://youtu.be/pkEJzp7abiA?t=158 - https://youtu.be/L0wu2Xo87Qg?t=124\n\nQuinta forma: Jodan\n\nhttps://youtu.be/bFFZXKWHPyE?t=6 - https://youtu.be/L0wu2Xo87Qg?t=164\n\nSexta forma: Jodan\n\nhttps://youtu.be/bFFZXKWHPyE?t=67\n\nPrimeira forma: Chudan\n\nhttps://youtu.be/kHnW1Oi8B1E?t=5 - https://youtu.be/L0wu2Xo87Qg?t=189\n\nSegunda forma: Chudan\n\nhttps://youtu.be/kHnW1Oi8B1E?t=40 - https://youtu.be/L0wu2Xo87Qg?t=209\n\nTerceira forma: Chudan\n\nhttps://youtu.be/kHnW1Oi8B1E?t=96 - https://youtu.be/L0wu2Xo87Qg?t=234\n\nQuarta forma: Chudan\n\nhttps://youtu.be/kHnW1Oi8B1E?t=127 - https://youtu.be/L0wu2Xo87Qg?t=252 - https://youtu.be/L0wu2Xo87Qg?t=911\n\nQuinta forma: Chudan\n\nhttps://youtu.be/bFFZXKWHPyE?t=124 - https://youtu.be/L0wu2Xo87Qg?t=276 - https://youtu.be/L0wu2Xo87Qg?t=930\n\nSexta forma: Chudan\n\nhttps://youtu.be/bFFZXKWHPyE?t=190\n\nPrimeira forma: Maegeri\n\nhttps://youtu.be/oJUaFXIUqIw?t=2 - https://youtu.be/L0wu2Xo87Qg?t=322\n\nSegunda forma: Maegeri\n\nhttps://youtu.be/oJUaFXIUqIw?t=23 - https://youtu.be/L0wu2Xo87Qg?t=341 - https://youtu.be/L0wu2Xo87Qg?t=762\n\nTerceira forma: Maegeri\n\nhttps://youtu.be/oJUaFXIUqIw?t=72 - https://youtu.be/L0wu2Xo87Qg?t=368 - https://youtu.be/L0wu2Xo87Qg?t=807\n\nQuarta forma: Maegeri\n\nhttps://youtu.be/oJUaFXIUqIw?t=137 - https://youtu.be/L0wu2Xo87Qg?t=391 - https://youtu.be/L0wu2Xo87Qg?t=857\n\nQuinta forma: Maegeri\n\nhttps://youtu.be/bFFZXKWHPyE?t=254 - https://youtu.be/L0wu2Xo87Qg?t=412\n\nSexta forma: Maegeri\n\nhttps://youtu.be/bFFZXKWHPyE?t=290\n\nPrimeira forma: Yokogeri\n\nhttps://youtu.be/kaJSbm8QTmg?t=1 - https://youtu.be/L0wu2Xo87Qg?t=430\n\nSegunda forma: Yokogeri\n\nhttps://youtu.be/kaJSbm8QTmg?t=35 - https://youtu.be/L0wu2Xo87Qg?t=450\n\nTerceira forma: Yokogeri\n\nhttps://youtu.be/bFFZXKWHPyE?t=334 - https://youtu.be/L0wu2Xo87Qg?t=470\n\nPrimeira forma: Mawashigeri\n\nhttps://youtu.be/hD-pmichynE?t=3\n\nhttps://youtu.be/L0wu2Xo87Qg?t=509\n\nSegunda forma: Mawashigeri\n\nhttps://youtu.be/hD-pmichynE?t=65 - https://youtu.be/L0wu2Xo87Qg?t=527\n\nTerceira forma: Mawashigeri\n\nhttps://youtu.be/bFFZXKWHPyE?t=381 - https://youtu.be/L0wu2Xo87Qg?t=555",
+        "token_count": 183,
+        "schema_name": "section",
+        "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+        "document_id": "karate-ivan",
+        "created": "2026-11-30",
+        "updated": "2026-12-08"
+      },
+      {
+        "section_id": "karate-ivan::p030",
+        "ingest_id": "karate-ivan",
+        "ordinal": 30,
+        "title": "HEIAN SHODAN",
+        "chunk_ids": [
+          "karate-ivan::c00033"
+        ],
+        "page_numbers": [
+          13,
+          14
+        ],
+        "text": "Jodan:\n\nhttps://youtu.be/LhMrrMhy-og\n\nChudan:\n\nhttps://youtu.be/VsTF8DuNkpM\n\nMaegeri\n\nhttps://youtu.be/rq67slGGZAw\n\nYokogeri\n\nhttps://youtu.be/oSPe3ER_YdQ\n\nMawashigeri\n\nhttps://youtu.be/d-YZ8euC_YQ\n\nUshirogeri\n\nhttps://youtu.be/Jz29U2vjDFY\n\nKizami-zuki\n\nhttps://youtu.be/FxmndjHmQyA\n\nGyakuzuki\n\nhttps://youtu.be/JNBCrAawDqc -\n\nShotokan Karate Complete Guide by Hirokazu Kanazawa Vol 1, 2 e 3 https://www.youtube.com/watch?v=02IYA52sHO4&list=PLI4LAfKsNZJNsOgrDihS2Nn60-WZ_Dl 8t",
+        "token_count": 31,
+        "schema_name": "section",
+        "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+        "document_id": "karate-ivan",
+        "created": "2026-11-30",
+        "updated": "2026-12-08"
+      },
+      {
+        "section_id": "karate-ivan::p031",
+        "ingest_id": "karate-ivan",
+        "ordinal": 31,
+        "title": "Bukai (Aplicação da Kata): https://youtu.be/fa50XcWj-yI",
+        "chunk_ids": [
+          "karate-ivan::c00034"
+        ],
+        "page_numbers": [
+          14
+        ],
+        "text": "http://shotokankaratecsl.com/Kata%2001-%20Heian%20Shodan.html https://www.youtube.com/watch?v=lZyI9mtk924",
+        "token_count": 2,
+        "schema_name": "section",
+        "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+        "document_id": "karate-ivan",
+        "created": "2026-11-30",
+        "updated": "2026-12-08"
+      },
+      {
+        "section_id": "karate-ivan::p032",
+        "ingest_id": "karate-ivan",
+        "ordinal": 32,
+        "title": "HEIAN SANDAN",
+        "chunk_ids": [
+          "karate-ivan::c00037"
+        ],
+        "page_numbers": [
+          15
+        ],
+        "text": "http://shotokankaratecsl.com/Kata%2002%20-%20Heian%20Nidan.html https://www.youtube.com/watch?v=_ZPODff5Vew Bunkai (aplicação da Kata): https://youtu.be/vEWTtrto2BM",
+        "token_count": 7,
+        "schema_name": "section",
+        "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+        "document_id": "karate-ivan",
+        "created": "2026-11-30",
+        "updated": "2026-12-08"
+      },
+      {
+        "section_id": "karate-ivan::p033",
+        "ingest_id": "karate-ivan",
+        "ordinal": 33,
+        "title": "Bunkai (aplicação da Kata): https://youtu.be/i10OJIzJTis",
+        "chunk_ids": [
+          "karate-ivan::c00038"
+        ],
+        "page_numbers": [
+          15
+        ],
+        "text": "http://shotokankaratecsl.com/Kata%2003%20-%20Heian%20Sandan.html https://www.youtube.com/watch?v=28T1JbwbjuE",
+        "token_count": 2,
+        "schema_name": "section",
+        "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+        "document_id": "karate-ivan",
+        "created": "2026-11-30",
+        "updated": "2026-12-08"
+      },
+      {
+        "section_id": "karate-ivan::p034",
+        "ingest_id": "karate-ivan",
+        "ordinal": 34,
+        "title": "Bunkai (aplicação da Kata): https://youtu.be/ou-_EU2xE3U",
+        "chunk_ids": [
+          "karate-ivan::c00040"
+        ],
+        "page_numbers": [
+          16
+        ],
+        "text": "http://shotokankaratecsl.com/Kata%2004%20-%20Heian%20Yondan.html https://www.youtube.com/watch?v=qxw4Guoogu0",
+        "token_count": 2,
+        "schema_name": "section",
+        "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+        "document_id": "karate-ivan",
+        "created": "2026-11-30",
+        "updated": "2026-12-08"
+      },
+      {
+        "section_id": "karate-ivan::p035",
+        "ingest_id": "karate-ivan",
+        "ordinal": 35,
+        "title": "Bunkai (aplicação da Kata): https://www.youtube.com/watch?v=bC9dICRVyp4",
+        "chunk_ids": [
+          "karate-ivan::c00042"
+        ],
+        "page_numbers": [
+          16
+        ],
+        "text": "https://shotokankaratecsl.com/Kata%2005%20-%20Heian%20Godan.html https://www.youtube.com/watch?v=dkCHEv5y51A https://www.youtube.com/watch?v=TYSPRYnPQmM https://www.youtube.com/watch?v=NN4dW2azhFE https://www.youtube.com/watch?v=dMDhUzHXys0",
+        "token_count": 5,
+        "schema_name": "section",
+        "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+        "document_id": "karate-ivan",
+        "created": "2026-11-30",
+        "updated": "2026-12-08"
+      },
+      {
+        "section_id": "karate-ivan::p036",
+        "ingest_id": "karate-ivan",
+        "ordinal": 36,
+        "title": "1 - Ichi (Diz-se: Ich) 2 - Ni",
+        "chunk_ids": [
+          "karate-ivan::c00043"
+        ],
+        "page_numbers": [
+          16
+        ],
+        "text": "Bunkai (aplicação da Kata): https://www.youtube.com/watch?v=bC9dICRVyp4\n\nContar até 10 em Japonês: https://www.youtube.com/watch?v=v5ua_5SlL6g",
+        "token_count": 11,
+        "schema_name": "section",
+        "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+        "document_id": "karate-ivan",
+        "created": "2026-11-30",
+        "updated": "2026-12-08"
+      },
+      {
+        "section_id": "karate-ivan::p037",
+        "ingest_id": "karate-ivan",
+        "ordinal": 37,
+        "title": "POSIÇÕES",
+        "chunk_ids": [
+          "karate-ivan::c00044"
+        ],
+        "page_numbers": [
+          16,
+          17
+        ],
+        "text": "1 - Ichi (Diz-se: Ich) 2 - Ni\n\n3 - San 4 - Si (Diz-se: Chi) 5 - Go 6 - Roku (Diz-se: Rok) 7 - Sichi (Diz-se: Chitch) 8 - Hachi (Diz-se: Hach) 9 - Kyuu (Diz-se: Kiu) 10 - Ju (Diz-se: Jew)",
+        "token_count": 44,
+        "schema_name": "section",
+        "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+        "document_id": "karate-ivan",
+        "created": "2026-11-30",
+        "updated": "2026-12-08"
+      },
+      {
+        "section_id": "karate-ivan::p038",
+        "ingest_id": "karate-ivan",
+        "ordinal": 38,
+        "title": "Sobre Gichin Funakoshi https://www.scribd.com/document/39530910/KARATE-DO-Gichin-Funakoshi",
+        "chunk_ids": [
+          "karate-ivan::c00045"
+        ],
+        "page_numbers": [
+          18
+        ],
+        "text": "As origens... Te, Shuri-te, Naha-Te, Tomari-Te, etc... https://www.scribd.com/doc/52360639/Apostila-de-Karate-Shotokan https://www.researchgate.net/publication/324979293_O_LIVRO_DE_KARATE_DE_HELIO_AR AKAKI_SENSEI_A_JORNADA_ESPIRITUAL",
+        "token_count": 10,
+        "schema_name": "section",
+        "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+        "document_id": "karate-ivan",
+        "created": "2026-11-30",
+        "updated": "2026-12-08"
+      },
+      {
+        "section_id": "karate-ivan::p039",
+        "ingest_id": "karate-ivan",
+        "ordinal": 39,
+        "title": "https://skpeniche.wixsite.com/skpeniche-pt https://skiportugal.pt/ https://www.skifworld.com/",
+        "chunk_ids": [
+          "karate-ivan::c00046",
+          "karate-ivan::c00047"
+        ],
+        "page_numbers": [
+          18
+        ],
+        "text": "Sobre Gichin Funakoshi https://www.scribd.com/document/39530910/KARATE-DO-Gichin-Funakoshi\n\nHISTORIA DO SHOTOKAN KARATE https://youtu.be/qUFcCyfV-h8 + https://youtu.be/-Endz8hLjbw + https://youtu.be/8c8w7MVIQus https://youtu.be/jH9TDqeAPFA\n\nhttps://skpeniche.wixsite.com/skpeniche-pt https://skiportugal.pt/ https://www.skifworld.com/",
+        "token_count": 17,
+        "schema_name": "section",
+        "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+        "document_id": "karate-ivan",
+        "created": "2026-11-30",
+        "updated": "2026-12-08"
+      }
+    ],
+    "gallery_items": [],
+    "chunks_registry_path": null,
+    "sections_registry_path": null,
+    "title": "KARATE_ivan.pdf",
+    "aliases": [],
+    "tags": [],
+    "generated_tags": [],
+    "all_tags": "",
+    "description": null,
+    "filepath": "/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf",
+    "triples": [],
+    "discovery_card_parts": {
+      "ingest_line": " · 40 sections",
+      "header": "KARATE_ivan.pdf",
+      "body": "",
+      "tags": "",
+      "download_line": " · 📄 local",
+      "key_entities_line": "",
+      "triples_line": "",
+      "links_blurb": "",
+      "generate_line": ""
+    },
+    "discovery_card_order": [
+      "header",
+      "ingest_line",
+      "download_line",
+      "body",
+      "key_entities_line",
+      "triples_line",
+      "links_blurb",
+      "generate_line",
+      "tags"
+    ],
+    "discovery_card": "KARATE_ivan.pdf\n\n· 40 sections\n\n· 📄 local",
+    "summary_card_parts": {
+      "header": "KARATE_ivan.pdf",
+      "body": "",
+      "classification": "",
+      "key_entities_summary": "",
+      "triples_summary": "",
+      "links_summary": ""
+    },
+    "summary_card_order": [
+      "header",
+      "body",
+      "key_entities_summary",
+      "triples_summary",
+      "classification",
+      "links_summary"
+    ],
+    "summary_card": "KARATE_ivan.pdf",
+    "detail_card_parts": {
+      "ingest_info": "",
+      "header": "### KARATE_ivan.pdf\n",
+      "identity": "**Type:** ingestable\n",
+      "summary": "",
+      "description": "",
+      "facts": "",
+      "classification": "",
+      "download_block": "#### Download / materialize\n| Field | Value |\n|------|-------|\n| Path | `/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf` |\n",
+      "key_people_section": "",
+      "key_organizations_section": "",
+      "key_places_section": "",
+      "key_events_section": "",
+      "key_terms_section": "",
+      "key_quotes_section": "",
+      "key_works_section": "",
+      "triples_section": "",
+      "links_section": "",
+      "generate_block": ""
+    },
+    "detail_card_order": [
+      "header",
+      "identity",
+      "summary",
+      "description",
+      "facts",
+      "key_people_section",
+      "key_organizations_section",
+      "key_places_section",
+      "key_events_section",
+      "key_works_section",
+      "key_terms_section",
+      "key_quotes_section",
+      "triples_section",
+      "links_section",
+      "ingest_info",
+      "download_block",
+      "generate_block",
+      "classification"
+    ],
+    "detail_card": "### KARATE_ivan.pdf\n\n**Type:** ingestable\n\n#### Download / materialize\n| Field | Value |\n|------|-------|\n| Path | `/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf` |",
+    "facts_card_parts": {
+      "ingest_table": "",
+      "facts_table": "",
+      "key_entities_table": "",
+      "triples_table": ""
+    },
+    "facts_card_order": [
+      "facts_table",
+      "ingest_table",
+      "key_entities_table",
+      "triples_table"
+    ],
+    "facts_card": "",
+    "available_cards": [
+      "discovery_card",
+      "summary_card",
+      "facts_card",
+      "detail_card"
+    ],
+    "embedded_cards": [],
+    "indexed_fields": [
+      "filepath",
+      "ingest_id",
+      "/ingest_info/chunk_count",
+      "/ingest_info/status",
+      "/ingest_info/content_hash",
+      "note_path",
+      "generate_outputs",
+      "title",
+      "name",
+      "aliases",
+      "type",
+      "/key_people",
+      "/key_organizations",
+      "/key_events",
+      "/key_places",
+      "/key_quotes",
+      "/key_works",
+      "/key_terms",
+      "links",
+      "youtube_links",
+      "telegram_links"
+    ],
+    "links": [],
+    "youtube_links": [],
+    "telegram_links": [],
+    "n_links": null,
+    "n_youtube_links": null,
+    "n_telegram_links": null,
+    "file_info": {
+      "modified": "2026-11-13 22:13:23",
+      "content_size_kb": 359.4
+    },
+    "doc_info": {
+      "title": "KARATE",
+      "page_count": 18,
+      "metadata_source": "pypdf"
+    },
+    "updated": "2026-12-08",
+    "created": "2026-11-15",
+    "notes": [],
+    "overview": "",
+    "examples": [],
+    "keywords": [],
+    "key_people": [],
+    "key_organizations": [],
+    "key_events": [],
+    "key_places": [],
+    "key_quotes": [],
+    "key_works": [],
+    "key_terms": []
+  }
+]

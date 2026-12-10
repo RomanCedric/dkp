@@ -1,0 +1,10 @@
+[
+  {
+    "primary_key": "karate-ivan",
+    "cards": {
+      "discovery_card": "KARATE_ivan.pdf\n\n· 40 sections\n\n· 📄 local",
+      "summary_card": "KARATE_ivan.pdf",
+      "detail_card": "### KARATE_ivan.pdf\n\n**Type:** ingestable\n\n#### Download / materialize\n| Field | Value |\n|------|-------|\n| Path | `/mnt/Data/Bruce/Courses/MMA/Karate/KARATE_ivan.pdf` |"
+    }
+  }
+]

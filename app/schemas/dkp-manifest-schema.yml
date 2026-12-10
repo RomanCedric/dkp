@@ -1,0 +1,173 @@
+# schemas/domains/dkp/dkp-manifest-schema.yml
+schema_name: dkp-manifest
+schema_version: "2026-12"
+
+description: |
+  Domain Knowledge Pack manifest: identity, license, content hash, and
+  inventory counts. On-chain / catalog layer; heavy payload stays off-chain.
+
+imports:
+  - domains/domain-schema.yml   # if you want cards later; else drop
+
+# Optional: extends domain only when packs are first-class registry rows
+# extends:
+#   - domain
+
+domain_name: DKP Manifest
+primary_key: pack_id
+
+properties:
+  pack_id:
+    type: string
+    annotation: str
+    description: Stable pack id (kebab / normalize_id)
+    # default often set at export: "{{ domain_slug }}-{{ version }}" or hash-derived
+
+  title:
+    type: string
+    annotation: str
+    required: true
+    description: Human pack title
+
+  domain_slug:
+    type: string
+    annotation: str
+    description: Logical domain (e.g. karate, cardano-docs)
+
+  version:
+    type: string
+    annotation: str
+    default: "0.1.0"
+    description: Semver of this pack revision
+
+  schema_version:
+    type: string
+    annotation: str
+    default: "2026-12"
+    description: DKP manifest schema version
+
+  description:
+    type: string
+    annotation: str
+    default: ""
+
+  publisher:
+    type: string
+    annotation: str
+    default: null
+    description: Publisher id / name / DID
+
+  license:
+    type: string
+    annotation: str
+    default: "CC-BY-4.0"
+    description: |
+      SPDX-style or short name. Prefer derivatives (summaries, entities, graph)
+      over full source text unless rights allow.
+
+  license_notes:
+    type: string
+    annotation: str
+    default: null
+
+  content_hash:
+    type: string
+    annotation: str
+    description: Hash over canonical pack payload (blake2b/sha256 hex)
+
+  hash_alg:
+    type: string
+    annotation: str
+    default: sha256
+
+  created:
+    type: string
+    annotation: str
+
+  updated:
+    type: string
+    annotation: str
+
+  source_scope:
+    type: string
+    annotation: str
+    enum: [item, collection, dot, custom]
+    default: item
+    description: What this pack was built from
+
+  source_refs:
+    type: list
+    annotation: List
+    default: []
+    description: |
+      Provenance pointers, e.g.
+      [{collection, primary_key, content_hash?}, ...]
+
+  parent_dot_id:
+    type: string
+    annotation: str
+    default: null
+
+  # Inventory (no heavy data)
+  counts:
+    type: dict
+    annotation: Dict
+    default: {}
+    description: |
+      e.g. parents, sections, chunks, entities, triples, media
+
+  artifacts:
+    type: list
+    annotation: List
+    default: []
+    description: |
+      Declared payload parts:
+      - { name: cards, path: cards.json, media_type, hash? }
+      - { name: sections, ... }
+      - { name: chunks, ... }
+      - { name: entities, ... }
+      - { name: triples, ... }
+      - { name: graph, ... }
+      - { name: gallery, ... }
+
+  retrieval:
+    type: dict
+    annotation: Dict
+    default: {}
+    description: |
+      How an agent should consume the pack offline/online:
+      endpoint, embed_model, card_types, etc.
+
+  policy:
+    type: dict
+    annotation: Dict
+    default:
+      include_source_text: false
+      include_chunks: true
+      include_sections: true
+      include_entities: true
+      include_triples: true
+      include_graph: true
+      include_gallery: true
+      include_cards: true
+    description: What was packaged (and implied redistribute intent)
+
+  tags:
+    type: list
+    annotation: List
+    default: []
+
+  status:
+    type: string
+    annotation: str
+    default: draft
+    enum: [draft, published, revoked]
+
+strongly_recommended:
+  - pack_id
+  - title
+  - domain_slug
+  - version
+  - license
+  - content_hash
+  - counts
