@@ -14,7 +14,7 @@ def main():
     print("script_addr:", pack_listing_address_bech32("testnet"))
     listing = build_pack_listing(
         pack_id="demo-pack-1",
-        content_hash=bytes(32),
+        content_hash="0a5e24a1ddbdfc25f44515917714c5ca0a0911ba1238532e92a0f8165c9577b3",
         price=2_000_000,
         publisher=bytes(28),
     )
