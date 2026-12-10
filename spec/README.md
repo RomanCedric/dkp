@@ -23,3 +23,14 @@ against: if the code and the spec disagree, one of them is wrong.
 
 - [`giftcard.md`](giftcard.md): the gift-card example protocol shipped with the
   generated project. Replace it with your own protocol's spec.
+
+## Protocol
+Register: lock min-ADA + PackListing datum at pack_listing.
+Buy: spend listing and pay ≥ price to publisher.
+Cancel: publisher signature.
+Content stays off-chain; content_hash is the commitment.
+
+
+
+**Business one-liner:** 
+DKP turns expensive document ingest into a sellable asset: the pack lives off-chain; Cardano stores the content hash, license, and settles pay-per-access so publishers get paid and agents don’t re-ingest.
